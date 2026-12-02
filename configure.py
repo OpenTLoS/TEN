@@ -27,7 +27,7 @@ from tools.project import (
 )
 
 # Game versions
-DEFAULT_VERSION = 0
+DEFAULT_VERSION = 1
 VERSIONS = [
     "G6SE7D",  # 0: The Legend of Spyro: A New Beginning (GameCube, USA)
     "RO7E7D",  # 1: The Legend of Spyro: The Eternal Night (Wii, USA)

@@ -1,9 +1,8 @@
-# OpenTLOS
+# TEN
 
-An attempt to decompile both "The Legend of Spyro" entries:
+Part of [OpenTLoS](https://github.com/OpenTLoS). An attempt to decompile "The Legend of Spyro: The Eternal Night" (Wii, RO7E7D), the default build version.
 
-- A New Beginning (contains debug symbols inside itself)
-- The Eternal Night
+A New Beginning (G6SE7D) is decompiled in [OpenTLoS/ANB](https://github.com/OpenTLoS/ANB). Its config stays here as reference data: `tools/tlos/match_ten.py` transfers ANB's debug-symbol names to TEN into `config/RO7E7D/anb_map.tsv`. Dawn of the Dragon lives in [OpenTLoS/DotD](https://github.com/OpenTLoS/DotD).
 
 ## How It Will Be Done
 
