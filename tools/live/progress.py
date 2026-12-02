@@ -136,11 +136,14 @@ def tally(groups: list[dict]) -> dict:
     }
 
 
-def game_doc(version: str, title: str) -> dict:
+def game_doc(version: str, title: str) -> dict | None:
+    """The game's progress entry, or None when it has no data source yet."""
     groups, source = from_report(version), "objdiff report"
     if groups is None or not any(f[2] for g in groups for f in g["fns"]):
         if (ROOT / "config" / version / "anb_map.tsv").exists():
             groups, source = from_symbol_map(version), "ANB symbol map"
+    if groups is None:
+        return None
     own = [g for g in groups if g["cat"] in OWN]
     libs = [g for g in groups if g["cat"] not in OWN]
     return {"id": version, "title": title, "source": source, "build": build_state(version),
@@ -149,7 +152,15 @@ def game_doc(version: str, title: str) -> dict:
 
 def main() -> int:
     now = time.time()
-    games = [game_doc(v, t) for v, t in GAMES]
+    games = []
+    for v, t in GAMES:
+        doc = game_doc(v, t)
+        if doc is None:
+            print(f"{v}: skipped, no build/{v}/report.json (run `ninja build/{v}/report.json`)", file=sys.stderr)
+        else:
+            games.append(doc)
+    if not games:
+        return 1
     recent = []
     if OUT.exists():
         try:
