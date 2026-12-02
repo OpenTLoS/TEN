@@ -16,5 +16,5 @@ xsyetopz/GodHand repo is a good example. You **must not** re-invent the wheel. A
 
 We got two discs:
 
-- `/Users/krystian/CodeProjects/xsyetopz/OpenTLOS/discs/Legend of Spyro, The - A New Beginning (USA).rvz` (CONTAINS DEBUG SYMBOLS EMBEDDED!)
-- `/Users/krystian/CodeProjects/xsyetopz/OpenTLOS/discs/Legend of Spyro, The - The Eternal Night (USA).rvz`
+- `/Users/krystian/CodeProjects/OpenTLoS/ANB/discs/Legend of Spyro, The - A New Beginning (USA).rvz` (CONTAINS DEBUG SYMBOLS EMBEDDED!)
+- `/Users/krystian/CodeProjects/OpenTLoS/TEN/discs/Legend of Spyro, The - The Eternal Night (USA).rvz`
